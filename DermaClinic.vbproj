@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  DermaClinic.vbproj — Visual Basic .NET WinForms
+  Target: .NET Framework 4.8
+
+  SETUP:
+  1. Run SQL/01_CreateDatabase.sql in SSMS (new installs)
+  2. Open this .vbproj in Visual Studio → F5 (SchemaMigrator auto-upgrades older DBs)
+-->
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net48</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <RootNamespace>DermaClinic</RootNamespace>
+    <AssemblyName>DermaClinic</AssemblyName>
+    <MyType>Empty</MyType>
+    <UseApplicationFramework>false</UseApplicationFramework>
+    <StartupObject>DermaClinic.Program</StartupObject>
+    <LangVersion>latest</LangVersion>
+    <OptionStrict>Off</OptionStrict>
+    <OptionExplicit>On</OptionExplicit>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Include="Classes\DatabaseHelper.vb" />
+    <Compile Include="Classes\DoctorService.vb" />
+    <Compile Include="Classes\SchemaMigrator.vb" />
+    <Compile Include="Classes\PatientService.vb" />
+    <Compile Include="Classes\PatientRecordService.vb" />
+    <Compile Include="Classes\PatientSearchHelper.vb" />
+    <Compile Include="Classes\PatientSearchPanel.vb" />
+    <Compile Include="Classes\UIHelper.vb" />
+    <Compile Include="Classes\UILayout.vb" />
+    <Compile Include="Classes\Session.vb" />
+    <Compile Include="Classes\ValidationHelper.vb" />
+    <Compile Include="Program.vb" />
+    <Compile Include="Forms\LoginForm.vb" />
+    <Compile Include="Forms\DashboardForm.vb" />
+    <Compile Include="Forms\PatientRegistrationForm.vb" />
+    <Compile Include="Forms\PatientRecordsForm.vb" />
+    <Compile Include="Forms\DiagnosisForm.vb" />
+    <Compile Include="Forms\PrescriptionForm.vb" />
+    <Compile Include="Forms\AppointmentForm.vb" />
+    <Compile Include="Forms\MedicalHistoryForm.vb" />
+    <Compile Include="Forms\VisitHistoryDoctorSearchForms.vb" />
+    <Compile Include="Forms\PrintReportUserMgmtSettingsForms.vb" />
+    <Compile Include="Forms\AllForms.Designer.vb" />
+  </ItemGroup>
+
+</Project>
